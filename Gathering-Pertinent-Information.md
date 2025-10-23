@@ -35,8 +35,11 @@ Using a stationary camera with a movable object and tent improves consistency in
 Example Images / Actions
 
 image ---------------> OBJECT ROTATION
+
 image ---------------> OBJECT TILT
+
 image -------------------> OBJECT MOVEMENT INSIDE TENT
+
 image ---------------------> LIGHT ADJUSTMENT
 
 
